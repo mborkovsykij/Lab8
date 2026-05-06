@@ -1,4 +1,0 @@
-C:\Users\mbork\source\repos\8 лаба\obj\Debug\net8.0\HotelBookingSystem.UI.GeneratedMSBuildEditorConfig.editorconfig
-C:\Users\mbork\source\repos\8 лаба\obj\Debug\net8.0\HotelBookingSystem.UI.AssemblyInfoInputs.cache
-C:\Users\mbork\source\repos\8 лаба\obj\Debug\net8.0\HotelBookingSystem.UI.AssemblyInfo.cs
-C:\Users\mbork\source\repos\8 лаба\obj\Debug\net8.0\HotelBookingSystem.UI.csproj.CoreCompileInputs.cache
